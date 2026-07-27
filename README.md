@@ -1,4 +1,4 @@
-# 💍 Indian Wedding Cost Analysis
+#  Indian Wedding Cost Analysis
 
 ##  Project Overview
 The **Indian Wedding Cost Analysis** project explores various factors that influence wedding expenses using Python and data visualization techniques. The dataset contains information about wedding types, locations, decoration, entertainment, photography, clothing expenses, and other cost-related attributes.
